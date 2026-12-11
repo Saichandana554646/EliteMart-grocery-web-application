@@ -1,0 +1,55 @@
+/* EliteMart pink + light-green skin. Loaded last so it refines every page. */
+:root { --mint: #8fe3a8; --mint-deep: #34c77b; --pink-soft: #ffd6e8; --grad: linear-gradient(135deg, #ff3d8b 0%, #ff8cc0 55%, #8fe3a8 100%); --glow: 0 10px 26px rgba(255, 61, 139, .22); }
+body { background: linear-gradient(180deg, #fff5fa 0%, #f3fff8 100%) fixed; }
+::selection { background: var(--pink-soft); color: var(--navy); }
+.hdr { background: rgba(255, 255, 255, .93); backdrop-filter: blur(10px); border-bottom: 3px solid transparent; border-image: var(--grad) 1; box-shadow: 0 6px 20px rgba(255, 61, 139, .08); }
+.note-bar { background: var(--grad); color: #2b1a3f; font-weight: 600; }
+.btn-brand, .btn-elite { background: linear-gradient(135deg, #ff3d8b, #ff6fb0); box-shadow: 0 6px 16px rgba(255, 61, 139, .28); }
+.btn-brand:hover, .btn-elite:hover { background: linear-gradient(135deg, #e0206f, #ff3d8b); }
+.btn-navy { background: linear-gradient(135deg, #2b1a3f, #4a3166); }
+.btn-ghost { border-color: #ff3d8b; color: #e0206f; } .btn-ghost:hover { background: #ff3d8b; border-color: #ff3d8b; color: #fff; }
+.add-btn { background: #fff; color: #e0206f; border: 1.5px solid #ff3d8b; border-radius: 10px; font-weight: 800; padding: .35rem 1.1rem; transition: .18s; }
+.add-btn:hover { background: linear-gradient(135deg, #ff3d8b, #ff6fb0); color: #fff; box-shadow: var(--glow); }
+.stepper { background: linear-gradient(135deg, #ff3d8b, #ff6fb0); color: #fff; border-radius: 10px; } .stepper button, .stepper span { color: #fff; }
+.pcard { border: 1px solid var(--pink-soft); border-radius: 18px; background: #fff; transition: transform .22s, box-shadow .22s; }
+.pcard:hover { transform: translateY(-5px); box-shadow: 0 16px 34px rgba(255, 61, 139, .2); }
+.pcard-img { background: linear-gradient(160deg, #fff 0%, #f1fdf5 100%); border-color: #e1f7e9; }
+.pcard-off { background: linear-gradient(135deg, #34c77b, #8fe3a8); color: #0d3a22; font-weight: 800; }
+.pcard-time { color: #1b8a50; font-weight: 700; }
+.pcard-heart.on i { color: #ff3d8b; }
+.section-head h2 { position: relative; padding-left: .85rem; }
+.section-head h2::before { content: ""; position: absolute; left: 0; top: 12%; bottom: 12%; width: 5px; border-radius: 5px; background: linear-gradient(180deg, #ff3d8b, #8fe3a8); }
+.ccard { border: 1px solid var(--pink-soft); } .ccard:hover { box-shadow: 0 14px 30px rgba(255, 61, 139, .2); border-color: #ff8cc0; }
+.ccard-img { background: linear-gradient(160deg, #ffe6f1, #e8fbef); }
+.carousel, .pbanner { box-shadow: 0 18px 40px rgba(255, 61, 139, .22); }
+.page-title::after { content: ""; display: block; width: 74px; height: 4px; border-radius: 4px; background: var(--grad); margin-top: .45rem; }
+.badge-n { background: #34c77b; color: #0d3a22; font-weight: 800; }
+.detail, .cart-lines, .bill, .coupon { border-radius: 20px; }
+.detail { background: #fff; border: 1px solid var(--pink-soft); box-shadow: var(--glow); }
+.bill { border: 1px solid var(--pink-soft); box-shadow: var(--glow); }
+.bottomnav { border-top: 3px solid transparent; border-image: var(--grad) 1; }
+.footer { background: linear-gradient(135deg, #2b1a3f 0%, #4a1d4f 60%, #1b5e3a 100%); }
+.footer a:hover { color: var(--mint); }
+.catstrip { background: linear-gradient(90deg, #fff0f7, #effff5); }
+.ok-txt { color: #1b8a50; }
+.toast-em { border-left: 5px solid #34c77b; }
+
+/* Unique EliteMart logo colours: violet -> hot pink wordmark with a gold crown mark */
+.logo-text b { background: linear-gradient(90deg, #7b2ff7, #ff2e93); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.footer .logo-text b { background: linear-gradient(90deg, #c9a7ff, #ff8cc0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.logo svg { filter: drop-shadow(0 4px 8px rgba(123, 47, 247, .35)); }
+/* My Cart button: blue */
+.cart-btn { background: linear-gradient(135deg, #2f80ff, #0b57d0); color: #fff; box-shadow: 0 6px 16px rgba(11, 87, 208, .32); }
+.cart-btn:hover { background: linear-gradient(135deg, #1f6fef, #0847b0); color: #fff; transform: translateY(-2px); }
+.cart-btn .badge-n { background: #fff; color: #0b57d0; }
+/* Product page: show the whole photo, tidy buy row */
+.detail-img { background: #fff; border: 1px solid #f7dcea; } .detail-img img { object-fit: contain; }
+.buy-row .btn-brand, .buy-row .btn-navy { min-height: 44px; }
+
+/* Shop-by-category tiles: identical size and height for every tile */
+.ccard { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 100%; align-self: stretch; }
+.ccard-img { width: 100%; aspect-ratio: 1 / 1; flex: none; }
+.ccard-img img { width: 100%; height: 100%; object-fit: cover; }
+.ccard strong { min-height: 2.6em; display: flex; align-items: center; justify-content: center; line-height: 1.25; }
+.pcard-img img { object-fit: cover; }
+.auth-title { text-align: center; font-size: 1.15rem; font-weight: 800; color: var(--navy); margin: .4rem 0 .2rem; }

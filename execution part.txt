@@ -1,0 +1,16 @@
+# ELITEMART — PROJECT QUICK START
+
+To launch EliteMart, open the project directory in VS Code and execute:
+
+```bash
+npm install
+npm run dev
+```
+
+To prepare the application for production:
+
+```bash
+npm run build
+```
+
+For complete project documentation, application features, setup guidance, deployment instructions, and demo limitations, refer to `README.md`.

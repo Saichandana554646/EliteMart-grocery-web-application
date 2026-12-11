@@ -1,0 +1,30 @@
+{
+  "name": "elite-mart",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch-images": "node scripts/fetch-images.mjs",
+    "check-images": "node scripts/fetch-images.mjs --check",
+    "test:logic": "esbuild scripts/logic.test.mjs --bundle --platform=node --format=esm --outfile=.logic-test.mjs --log-level=error && node .logic-test.mjs",
+    "build-manifest": "node scripts/build-manifest.mjs",
+    "fetch-images:redo": "node scripts/fetch-images.mjs --redo",
+    "drop-images": "node scripts/drop-images.mjs",
+    "clear-images": "node scripts/clear-images.mjs",
+    "fix-images": "node scripts/fix-images.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.13.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.21"
+  }
+}

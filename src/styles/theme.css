@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+/* EliteMart design tokens. Old names (--ink, --sand...) are aliases so earlier components keep working. */
+:root {
+  --brand: #ff3d8b; --brand-dark: #e0206f;
+  --navy: #2b1a3f; --teal: #34c77b; --ivory: #fff5fa; --card: #FFFFFF; --text: #252525;
+  --ink: var(--navy); --paper: var(--card); --sand: var(--ivory); --sand-deep: #f7dcea;
+  --muted: #75687f; --fresh: var(--teal); --sale: #e0245e;
+  --radius: 14px; --shadow: 0 8px 24px rgba(43, 26, 63, .09);
+  --font-display: "Sora", system-ui, sans-serif; --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ivory); color: var(--text); font-family: var(--font-body); line-height: 1.5; overflow-x: hidden; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -.01em; line-height: 1.2; color: var(--navy); }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+img { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.container-elite { width: min(1240px, 94%); margin-inline: auto; }
+.muted { color: var(--muted); }
+.center { text-align: center; margin: 1.5rem 0; }
+
+.btn-brand, .btn-navy, .btn-ghost, .btn-light, .btn-elite {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45rem; border: 1.5px solid transparent;
+  border-radius: 10px; padding: .65rem 1.3rem; font-weight: 700; font-size: .92rem; transition: transform .18s, background .18s, box-shadow .18s;
+}
+.btn-brand, .btn-elite { background: var(--brand); color: #fff; }
+.btn-brand:hover, .btn-elite:hover { background: var(--brand-dark); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(255,61,139,.35); color: #fff; }
+.btn-navy { background: var(--navy); color: #fff; } .btn-navy:hover { background: #1c1029; transform: translateY(-2px); color: #fff; }
+.btn-ghost { background: #fff; color: var(--navy); border-color: var(--navy); } .btn-ghost:hover { background: var(--navy); color: #fff; }
+.btn-light { background: #fff; color: var(--navy); } .btn-light:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.wide { width: 100%; }
+.only-mobile { display: none; }
+@media (max-width: 900px) { .only-mobile { display: inline-flex; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
