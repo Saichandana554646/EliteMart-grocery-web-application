@@ -1,796 +1,213 @@
-# 🛒 ELITEMART
+# EliteMart – Modern Grocery E-commerce Web Application
 
-## Modern Grocery E-Commerce Web Application
+EliteMart is a modern React-based grocery and household essentials shopping web application designed to provide a convenient and organized online shopping experience. It includes a customer-facing storefront and a dedicated admin portal for managing store operations.
 
-**A Modern, Responsive and Feature-Rich Online Grocery Shopping Platform**
+The application demonstrates essential e-commerce functionalities such as product browsing, category-based navigation, search, cart management, wishlist, checkout, order tracking, inventory management, customer management, and sales reporting.
 
-Developed by: **Sai Chandana Atiketi**
+**EliteMart is deployed on Vercel and is available online.**
 
----
+## Project Links
 
-# 1. PROJECT INFORMATION
+| Resource            | Link                                                                                                                                             |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Live Demo           | [https://elite-mart-grocery-web-application.vercel.app/](https://elite-mart-grocery-web-application.vercel.app/)                                 |
+| GitHub Repository   | [https://github.com/Saichandana554646/EliteMart-grocery-web-application](https://github.com/Saichandana554646/EliteMart-grocery-web-application) |
+| Deployment Platform | Vercel                                                                                                                                           |
 
-| Details | Information |
-|---|---|
-| Project Title | EliteMart – Modern Grocery E-Commerce Web Application |
-| Developer | Sai Chandana Atiketi |
-| Project Type | Frontend Web Application |
-| Domain | E-Commerce / Online Grocery Shopping |
-| Frontend Framework | React.js |
-| Programming Language | JavaScript ES6+ |
-| Markup Language | HTML5 |
-| Styling | CSS3 |
-| UI Framework | Bootstrap 5 |
-| Routing | React Router DOM |
-| State Management | React Context API |
-| Build Tool | Vite |
-| Data Persistence | Browser LocalStorage |
-| Development Environment | Visual Studio Code |
-| Version Control | Git and GitHub |
-| Deployment | Vercel-compatible frontend deployment |
+## Table of Contents
 
----
-
-# 2. PROJECT INTRODUCTION
-
-**EliteMart** is a modern grocery and household essentials e-commerce web application developed to provide customers with a convenient, interactive and user-friendly online shopping experience.
-
-The application allows customers to explore grocery products, browse different categories, search for items, manage shopping carts, maintain wishlists, apply promotional coupons and complete a simulated checkout process.
-
-EliteMart also provides a dedicated **Administrator Dashboard** for managing store operations, including products, categories, inventory, orders, customers, coupons, suppliers, POS billing and sales reports.
-
-The application is developed using React.js and modern frontend technologies. It follows a component-based architecture with reusable components, client-side routing and centralized application state management.
-
-The project demonstrates the essential workflows of an online grocery shopping platform through two major interfaces:
-
-- **Customer Application:** Provides product discovery, shopping cart, wishlist, checkout, order management and customer account functionality.
-- **Administrator Application:** Provides store-management functionality, inventory monitoring, order processing and sales reporting.
-
-The current implementation is a frontend demonstration application that uses browser LocalStorage for data persistence. It does not currently depend on a production backend server or remote database.
+- [Overview](#overview)
+- [Project Objectives](#project-objectives)
+- [Key Features](#key-features)
+- [Technology Stack](#technology-stack)
+- [Application Modules](#application-modules)
+- [Project Structure](#project-structure)
+- [Installation and Execution](#installation-and-execution)
+- [Available Commands](#available-commands)
+- [Demo Accounts](#demo-accounts)
+- [Data Storage and Persistence](#data-storage-and-persistence)
+- [Checkout and Payment Disclaimer](#checkout-and-payment-disclaimer)
+- [Product Images and Assets](#product-images-and-assets)
+- [Testing Checklist](#testing-checklist)
+- [Deployment](#deployment)
+- [Known Limitations](#known-limitations)
+- [Future Enhancements](#future-enhancements)
+- [Author](#author)
 
 ---
 
-# 3. PROJECT OBJECTIVES
-
-The primary objectives of EliteMart are:
-
-1. To develop a modern grocery e-commerce web application.
-2. To create an attractive and responsive user interface.
-3. To organize grocery products into multiple categories.
-4. To implement interactive product browsing and searching.
-5. To provide shopping cart and wishlist functionality.
-6. To implement customer registration and login.
-7. To develop delivery address management.
-8. To implement coupon and promotional discount functionality.
-9. To calculate product prices and checkout totals dynamically.
-10. To provide order history and order tracking interfaces.
-11. To develop separate Customer and Admin interfaces.
-12. To implement product and category management.
-13. To provide inventory and order management.
-14. To implement customer, coupon and supplier management.
-15. To provide POS billing and sales analytics.
-16. To gain practical experience in React.js, JavaScript, state management and frontend application architecture.
-
----
-
-# 4. TECHNOLOGIES AND TOOLS USED
-
-## 4.1 HTML5 – HyperText Markup Language
-
-HTML5 provides the structural foundation of the application.
-
-React uses JSX, which allows HTML-like syntax to be written inside JavaScript components.
-
-### HTML elements and concepts
-
-- Semantic HTML elements.
-- Header and navigation sections.
-- Main content sections.
-- Forms and input elements.
-- Buttons and interactive elements.
-- Images and media.
-- Tables and lists.
-- Footer sections.
-
-### Responsibilities in EliteMart
-
-- Organizing the application structure.
-- Displaying product information.
-- Creating forms for authentication and checkout.
-- Structuring customer and admin dashboards.
-- Displaying navigation and content sections.
-
-## 4.2 CSS3 – Cascading Style Sheets
-
-CSS3 is used to control the visual appearance of the application.
-
-It manages layouts, colours, typography, spacing, responsiveness, transitions and animations.
-
-### CSS concepts used
-
-- Selectors and properties.
-- Box Model.
-- Flexbox.
-- CSS Grid.
-- Margin and Padding.
-- Positioning.
-- Z-index.
-- Border Radius.
-- Box Shadow.
-- Transitions.
-- Transforms.
-- Hover Effects.
-- Media Queries.
-- Responsive Design.
-
-### CSS responsibilities
-
-- Styling the navigation bar.
-- Designing product cards.
-- Creating responsive layouts.
-- Styling shopping cart and checkout pages.
-- Designing customer and admin dashboards.
-- Providing visual consistency across application pages.
-
-## 4.3 JavaScript ES6+ – Application Programming
-
-JavaScript is the main programming language responsible for application behaviour and interactive functionality.
-
-It handles user interactions, calculations, application logic and data updates.
-
-### JavaScript concepts used
-
-- Variables and Data Types.
-- Functions and Arrow Functions.
-- Objects and Arrays.
-- Array Methods.
-- Conditional Statements.
-- Loops.
-- ES6 Modules.
-- Destructuring.
-- Spread Operator.
-- Template Literals.
-- Promises and Async/Await where required.
-- Event Handling.
-- JSON.
-- LocalStorage.
-- Dynamic Data Manipulation.
-
-### JavaScript responsibilities
-
-- Product filtering and searching.
-- Add to Cart operations.
-- Quantity management.
-- Wishlist operations.
-- Product price calculations.
-- Coupon validation.
-- Discount calculations.
-- Order creation.
-- Inventory updates.
-- Form validation.
-- Browser data persistence.
-
-## 4.4 React.js – Frontend Framework
-
-React.js is used to build the application's user interface using reusable components.
-
-Instead of creating the entire website as one large page, React divides the application into smaller, reusable and manageable components.
-
-### React concepts used
-
-**Components**
-
-Reusable building blocks of the application.
-
-Examples:
-
-- Navbar.
-- ProductCard.
-- CategoryCard.
-- Cart.
-- Wishlist.
-- Checkout.
-- CustomerDashboard.
-- AdminDashboard.
-- OrderTracking.
-
-**JSX**
-
-JSX allows HTML-like markup to be written inside JavaScript components.
-
-**Props**
-
-Props are used to pass information from parent components to child components.
-
-**State**
-
-State maintains changing application information such as cart items, product quantities, selected coupons and user interactions.
-
-**React Hooks**
-
-Important hooks include:
-
-- `useState()` – Manages component state.
-- `useEffect()` – Handles side effects.
-- `useContext()` – Accesses shared application state.
-- `useMemo()` – Memoizes calculated values where used.
-- `useCallback()` – Memoizes callback functions where used.
-
-**Conditional Rendering**
-
-Displays components depending on application conditions.
-
-For example, different dashboard content can be displayed depending on the authenticated user's role.
-
-**Component Reusability**
-
-Common interface elements can be reused across multiple pages.
-
-## 4.5 React Router DOM
-
-React Router DOM manages navigation between different pages without requiring traditional full-page reloads.
-
-### Responsibilities
-
-- Customer page navigation.
-- Product detail navigation.
-- Cart and checkout navigation.
-- Authentication navigation.
-- Customer account navigation.
-- Administrator route navigation.
-- Protected route handling.
-
-## 4.6 React Context API – State Management
-
-React Context API is used to share application data between components without passing props through multiple component levels.
-
-The application uses context-based state management for major functional areas.
-
-Examples include:
-
-- Authentication.
-- Products.
-- Shopping cart.
-- Wishlist.
-- Orders.
-- Location.
-- Store information.
-- Toast notifications.
-
-## 4.7 Bootstrap 5
-
-Bootstrap provides responsive layout utilities and reusable styling classes.
-
-### Responsibilities
-
-- Responsive grid layouts.
-- Spacing utilities.
-- Button styling.
-- Form layouts.
-- Navigation elements.
-- Responsive interface development.
-
-## 4.8 Bootstrap Icons
-
-Bootstrap Icons provides icons for different interface elements.
-
-Examples:
-
-- Shopping cart.
-- Wishlist.
-- User profile.
-- Search.
-- Notifications.
-- Dashboard navigation.
-- Product actions.
-
-## 4.9 Vite
-
-Vite is used as the frontend development server and build tool.
-
-### Features
-
-- Fast development server startup.
-- Hot Module Replacement.
-- Dependency handling.
-- Development workflow.
-- Production build generation.
-
-## 4.10 Browser LocalStorage
-
-LocalStorage is a browser storage mechanism used to retain demonstration data between page refreshes.
-
-It is used for browser-based application persistence.
-
-### Information maintained
-
-- User accounts and session information.
-- Product information.
-- Shopping cart.
-- Wishlist.
-- Orders.
-- Delivery addresses.
-- Coupons.
-- Supplier information.
-- Reward information.
-- Store-related data.
-
-**Important:** LocalStorage is not a centralized database. Data is stored within the individual browser and is not automatically synchronized between different users or devices.
-
----
-
-# 5. DEVELOPMENT TOOLS USED
-
-| Tool | Purpose |
-|---|---|
-| Visual Studio Code | Writing and managing source code |
-| Node.js | Running the JavaScript development environment |
-| npm | Installing project dependencies |
-| Vite | Running and building the React application |
-| Git | Version control |
-| GitHub | Hosting project source code |
-| Vercel | Frontend deployment |
-| Chrome Developer Tools | Debugging and testing |
-| File Explorer | Managing project files |
-
----
-
-# 6. APPLICATION MODULES
-
-EliteMart is divided into two major functional areas: Customer Application and Administrator Application.
-
-## 6.1 Customer Home Module
-
-The homepage introduces the EliteMart shopping platform and provides access to products and categories.
-
-### Features
-
-- Website navigation.
-- Promotional hero section.
-- Product search.
-- Category navigation.
-- Featured products.
-- Trending products.
-- Best-selling products.
-- Promotional banners.
-- Shopping shortcuts.
-- Footer information.
-
-## 6.2 Category Module
-
-The category module organizes grocery and household products into different sections.
-
-### Available Categories
-
-1. Fruits & Vegetables.
-2. Dairy, Bread & Eggs.
-3. Rice, Atta & Dal.
-4. Oil, Ghee & Masala.
-5. Snacks & Munchies.
-6. Cold Drinks & Juices.
-7. Breakfast & Sauces.
-8. Instant & Frozen Food.
-9. Bakery & Biscuits.
-10. Tea & Coffee.
-11. Sweet Tooth.
-12. Personal Care.
-13. Bath & Body.
-14. Beauty & Cosmetics.
-15. Baby Care.
-16. Household Essentials.
-17. Cleaning Supplies.
-18. Kitchen & Dining.
-19. Pet Care.
-20. Health & Wellness.
-
-## 6.3 Product Module
-
-The product module provides the main product browsing functionality.
-
-### Features
-
-- Product listings.
-- Product images.
-- Product names.
-- Product descriptions.
-- Product prices.
-- Original prices.
-- Discount information.
-- Category information.
-- Stock information.
-- Product detail pages.
-- Product-related actions.
-
-The project contains 128 seed product entries organized across 20 categories.
-
-## 6.4 Search and Filtering Module
-
-Customers can find products through the search and browsing functionality.
-
-### Features
-
-- Product searching.
-- Category-based browsing.
-- Product filtering.
-- Offer-related product discovery.
-- Product detail navigation.
-
-## 6.5 Shopping Cart Module
-
-The shopping cart manages selected products before checkout.
-
-### Features
-
-- Add products.
-- Remove products.
-- Increase product quantities.
-- Decrease product quantities.
-- Calculate subtotal.
-- Display product savings.
-- Apply available coupons.
-- Calculate delivery charges.
-- Calculate handling charges.
-- Display final payable amount.
-
-## 6.6 Wishlist Module
-
-The wishlist allows customers to save products for future purchases.
-
-### Features
-
-- Add products to wishlist.
-- Remove products from wishlist.
-- View saved products.
-- Move eligible products towards shopping cart operations.
-
-## 6.7 Authentication Module
-
-The authentication module provides customer and administrator login experiences.
-
-### Features
-
-- Customer registration.
-- Customer login.
-- Administrator login.
-- Session handling.
-- Role-based route checks.
-- Protected page access.
-
-Public customer registration does not provide an option to register as an administrator.
-
-## 6.8 Address Management Module
-
-Customers can manage their delivery addresses.
-
-### Features
-
-- Add a delivery address.
-- Edit an existing address.
-- Remove saved addresses.
-- Select a delivery address.
-- Validate delivery serviceability.
-
-The application includes delivery serviceability validation for Hyderabad PIN codes beginning with 500.
-
-## 6.9 Checkout Module
-
-The checkout module handles the order review and payment demonstration workflow.
-
-### Features
-
-- Address selection.
-- Order summary.
-- Product subtotal.
-- Coupon discounts.
-- Reward-point discounts.
-- Delivery charge calculation.
-- Handling fee calculation.
-- Final payable amount.
-- Payment method selection.
-
-## 6.10 Order Management Module
-
-The order module allows customers to access their purchase information.
-
-### Features
-
-- View order history.
-- View order details.
-- Track order status.
-- Cancel eligible orders.
-- Reorder where supported.
-- View order confirmation.
-
-## 6.11 Customer Account Module
-
-The customer account module provides access to personal shopping information.
-
-### Features
-
-- Profile information.
-- Saved addresses.
-- Order history.
-- Wishlist.
-- Reward information.
-- Account-related settings.
-
----
-
-# 7. ADMINISTRATOR DASHBOARD
-
-EliteMart provides a separate administrator portal for managing store operations.
-
-## 7.1 Admin Dashboard Overview
-
-The dashboard displays important store information.
-
-### Dashboard Information
-
-- Today's sales.
-- Total revenue.
-- Total orders.
-- Orders in progress.
-- Customer count.
-- Low-stock products.
-- Out-of-stock products.
-- Expiring products.
-- Revenue chart.
-- Top-selling products.
-- Recent orders.
-
-## 7.2 Product Management
-
-Administrators can manage the product catalogue.
-
-### Features
-
-- Add products.
-- View products.
-- Edit products.
-- Delete products.
-- Update product names.
-- Update product prices.
-- Update stock quantities.
-- Manage GST percentages.
-- Manage expiry information.
-- Associate suppliers.
-- Upload product photos.
-
-## 7.3 Category Management
-
-The category module manages the organization of products.
-
-### Features
-
-- Add categories.
-- Edit categories.
-- Delete categories.
-- Maintain product categorization.
-
-## 7.4 Inventory Management
-
-The inventory module provides stock-related operations.
-
-### Features
-
-- View available stock.
-- Update stock quantities.
-- Perform stock adjustments.
-- Identify low-stock products.
-- Identify out-of-stock products.
-- Monitor expiring products.
-- Monitor expired products.
-
-## 7.5 Order Management
-
-The order management module provides administrator controls for customer orders.
-
-### Features
-
-- View customer orders.
-- View order information.
-- Update order status.
-- Manage eligible cancellations.
-- Handle associated stock adjustments.
-- View GST invoice information.
-
-## 7.6 Customer Management
-
-The customer management module provides access to customer-related information.
-
-### Features
-
-- View customer information.
-- Review customer details.
-- Manage customer account status.
-- Block and unblock customers.
-
-## 7.7 Coupon Management
-
-Administrators can manage promotional discounts.
-
-### Features
-
-- Create coupons.
-- Edit coupons.
-- Delete coupons.
-- Configure percentage discounts.
-- Configure fixed-value discounts.
-- Set minimum order amounts.
-- Set maximum discount limits.
-- Manage coupon expiry.
-- Activate or deactivate coupons.
-
-## 7.8 Supplier Management
-
-The supplier module provides supplier-related management functionality.
-
-### Features
-
-- View suppliers.
-- Add suppliers.
-- Update supplier information.
-- Associate suppliers with products.
-
-## 7.9 Point of Sale (POS)
-
-The POS module demonstrates billing operations for walk-in customers.
-
-### Features
-
-- Select products.
-- Add products to a bill.
-- Calculate quantities and totals.
-- Calculate applicable GST.
-- Display invoice information.
-- Provide printable invoice views.
-
-## 7.10 Sales Reports and Analytics
-
-The reports module provides store-performance information.
-
-### Features
-
-- View sales information.
-- Review order statistics.
-- Filter reports by date range.
-- View sales-related summaries.
-- Export reports as CSV.
-
----
-
-# 8. INTERNAL WORKING OF THE APPLICATION
-
-This section explains how different application modules interact.
-
-## 8.1 Component-Based Architecture
-
-The application uses reusable React components.
-
-A large page is divided into smaller components to improve maintainability and reusability.
-
-Conceptual application structure:
+## Overview
+
+**Project Name:** EliteMart
+**Project Type:** Grocery E-commerce Web Application
+**Frontend Framework:** React.js
+**Build Tool:** Vite
+**Deployment Platform:** Vercel
+**Application Architecture:** Single Page Application (SPA)
+
+EliteMart provides an online shopping experience for everyday grocery and household products, including:
+
+- Fruits and vegetables
+- Dairy and bakery products
+- Food grains and staples
+- Snacks and beverages
+- Personal care products
+- Household essentials
+- Pet care products
+- Health and wellness products
+
+The application consists of two main portals:
+
+**1. Customer Portal**
+
+Allows customers to explore products, manage shopping carts and wishlists, place demo orders, manage delivery addresses, and view order history.
+
+**2. Admin Portal**
+
+Allows administrators to manage products, categories, inventory, orders, customers, coupons, suppliers, point-of-sale billing, and sales reports.
+
+The project includes a seed catalogue of 128 products organized into 20 categories.
+
+## Project Objectives
+
+- Develop a modern and responsive grocery shopping application.
+- Create an organized product catalogue with category-based navigation.
+- Implement product search and shopping functionalities.
+- Provide cart and wishlist management.
+- Demonstrate customer registration and login workflows.
+- Develop a separate admin dashboard for store management.
+- Implement product, category, inventory, and order management.
+- Demonstrate coupon discounts, reward points, and GST calculations.
+- Maintain application data using browser LocalStorage.
+- Deploy the application online using Vercel.
+
+## Key Features
+
+### Customer Portal
+
+- Responsive homepage with promotional banners and product collections.
+- Browse products across 20 categories.
+- Product search and category-based filtering.
+- Product details with pricing and stock information.
+- Shopping cart with quantity management.
+- Wishlist functionality.
+- Customer registration and login.
+- Delivery address management.
+- Checkout with coupon application.
+- Reward points and discount calculations.
+- Simulated UPI, card, and Cash on Delivery options.
+- Order confirmation page.
+- Order history and order tracking.
+- Eligible order cancellation and reorder functionality.
+- Customer profile and account management.
+- Store location selection.
+- Elite Rewards information.
+
+### Admin Portal
+
+- Separate administrator login.
+- Protected admin dashboard routes.
+- Dashboard with order and revenue summaries.
+- Product creation, editing, and deletion.
+- Product image upload.
+- Category management.
+- Inventory and stock management.
+- Low-stock and out-of-stock monitoring.
+- Order management and status updates.
+- Customer listing and block/unblock controls.
+- Coupon creation and management.
+- Supplier management.
+- Point-of-Sale (POS) billing.
+- GST calculation and printable invoice view.
+- Sales reports with date filters.
+- CSV report export.
+
+### Additional Application Features
+
+- Reusable React components.
+- Shared application state through Context API.
+- Client-side routing using React Router DOM.
+- LocalStorage-based data persistence.
+- Responsive layouts for different screen sizes.
+- Product image fallback handling.
+- Toast notifications and user feedback.
+- Separate customer and administrator workflows.
+
+## Technology Stack
+
+| Technology         | Purpose                           |
+| ------------------ | --------------------------------- |
+| HTML5              | Application structure             |
+| CSS3               | Styling and responsive layouts    |
+| JavaScript ES6+    | Application logic                 |
+| React.js 18        | Frontend development              |
+| React Router DOM   | Client-side navigation            |
+| Bootstrap 5        | UI styling and layout utilities   |
+| Bootstrap Icons    | Interface icons                   |
+| Vite 5             | Development server and build tool |
+| Context API        | Shared application state          |
+| LocalStorage       | Browser-based data persistence    |
+| Git                | Version control                   |
+| GitHub             | Source code hosting               |
+| Visual Studio Code | Development environment           |
+| Vercel             | Application deployment            |
+
+**Note:** The current application is frontend-only. It does not use a production backend API, remote database, or live payment gateway.
+
+## Application Modules
+
+### Customer Application
+
+| Module             | Description                                                    |
+| ------------------ | -------------------------------------------------------------- |
+| Home               | Displays banners, categories, offers, and product collections. |
+| Categories         | Displays available grocery categories.                         |
+| Products           | Supports product browsing and discovery.                       |
+| Product Details    | Displays individual product information.                       |
+| Cart               | Manages selected products and quantities.                      |
+| Wishlist           | Saves preferred products.                                      |
+| Login              | Provides customer authentication demonstration.                |
+| Checkout           | Handles address selection, coupons, and payment simulation.    |
+| Order Confirmation | Displays successful demo order confirmation.                   |
+| Orders             | Displays customer order history.                               |
+| Order Tracking     | Shows simulated order progress.                                |
+| Account            | Manages customer profile and account information.              |
+
+### Admin Application
+
+The admin application is organized under `src/pages/admin/`.
+
+| Module     | Description                                           |
+| ---------- | ----------------------------------------------------- |
+| Dashboard  | Displays store statistics and summaries.              |
+| Products   | Manages product information.                          |
+| Categories | Manages product categories.                           |
+| Inventory  | Manages product stock and inventory status.           |
+| Orders     | Reviews and updates customer orders.                  |
+| Customers  | Displays and manages customer accounts.               |
+| Coupons    | Manages promotional coupons.                          |
+| Suppliers  | Maintains supplier information.                       |
+| POS        | Supports demonstration billing for walk-in customers. |
+| Reports    | Displays sales reports and CSV export options.        |
+
+### Shared State and Utilities
+
+- `src/context/` – Contains shared application contexts for authentication, products, cart, wishlist, orders, location, store data, and notifications.
+- `src/hooks/` – Contains reusable hooks, including LocalStorage-related functionality.
+- `src/utils/` – Contains helper functions for calculations, coupons, GST, payments, rewards, order status, delivery checks, CSV exports, and image handling.
+- `src/data/` – Contains seed products, categories, demo users, banners, and image-related data.
+
+## Project Structure
+
+The repository is organized with the following main folders and files:
 
 ```text
-EliteMart
-│
-├── Customer Application
-│   ├── Home
-│   ├── Categories
-│   ├── Products
-│   ├── Product Details
-│   ├── Cart
-│   ├── Wishlist
-│   ├── Checkout
-│   ├── Authentication
-│   ├── Orders
-│   ├── Order Tracking
-│   └── Account
-│
-├── Admin Application
-│   ├── Dashboard
-│   ├── Products
-│   ├── Categories
-│   ├── Inventory
-│   ├── Orders
-│   ├── Customers
-│   ├── Coupons
-│   ├── Suppliers
-│   ├── POS
-│   └── Reports
-│
-├── Shared Components
-│   ├── Navbar
-│   ├── Product Cards
-│   ├── Forms
-│   └── Notifications
-│
-├── Context Providers
-│   ├── AuthContext
-│   ├── ProductContext
-│   ├── CartContext
-│   ├── WishlistContext
-│   └── OrderContext
-│
-└── Utility Functions
-    ├── Calculations
-    ├── Coupon Logic
-    ├── Payment Simulation
-    └── Data Management
-```
-
-This diagram represents the major functional areas rather than the exact source-code nesting.
-
-## 8.2 Add to Cart Working Process
-
-1. The customer opens the Shop section.
-2. The customer selects a product.
-3. The customer clicks Add to Cart.
-4. The product information is added to the cart state.
-5. The cart count is updated.
-6. The customer can increase or decrease product quantities.
-7. The application calculates the updated subtotal.
-8. Cart information is maintained through the configured browser storage mechanism.
-
-## 8.3 Coupon Calculation Process
-
-1. The customer adds products to the cart.
-2. The application calculates the subtotal.
-3. The customer enters a coupon code.
-4. The application validates the coupon.
-5. It checks the applicable minimum order amount.
-6. It calculates the discount.
-7. The final payable amount is updated.
-
-## 8.4 Checkout and Order Creation Process
-
-1. The customer opens the checkout page.
-2. The customer selects a delivery address.
-3. The application calculates the order summary.
-4. The customer selects a demonstration payment method.
-5. The payment simulation is processed.
-6. A demonstration order is created after the applicable successful checkout flow.
-7. Order information is maintained in browser-based application data.
-8. The customer can view the order in order history.
-
-## 8.5 Administrator Management Process
-
-The administrator interface provides controls for managing application information.
-
-For example:
-
-- Adding a product updates product data.
-- Editing a product changes its information.
-- Updating inventory changes stock information.
-- Updating an order changes its status.
-- Managing coupons changes available promotional information.
-- Reports use available order data to calculate statistics.
-
-## 8.6 Data Persistence Process
-
-The application uses React Context API for shared state management and LocalStorage for browser-based persistence.
-
-When application data is updated, the configured state and storage logic maintains the relevant information.
-
-The information remains within the browser profile and is not automatically synchronized across multiple devices.
-
----
-
-# 9. PROJECT FOLDER STRUCTURE
-
-The project follows a React and Vite application structure.
-
-The major source-code directories include:
-
-```text
-elite-mart/
+EliteMart-grocery-web-application/
 │
 ├── public/
 │   └── images/
 │       ├── products/
 │       └── backdrops/
-│
-├── scripts/
 │
 ├── src/
 │   ├── components/
@@ -802,455 +219,315 @@ elite-mart/
 │   │   └── admin/
 │   ├── styles/
 │   ├── utils/
-│   │
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
 │
+├── .gitignore
+├── README.md
+├── execution part.txt
 ├── index.html
 ├── package.json
 ├── package-lock.json
-├── vite.config.js
-└── README.md
+└── vite.config.js
 ```
 
-The project also includes product image assets and supporting image-management scripts.
+## Installation and Execution
 
-Refer to the actual repository for the complete file and component listing.
+Follow these steps to download and run EliteMart on your local machine.
 
----
+### Prerequisites
 
-# 10. PRODUCT CATALOGUE AND IMAGE ASSETS
+- Node.js (version 18 or later recommended)
+- npm
+- Git
+- Visual Studio Code or another code editor
+- A modern web browser
 
-EliteMart includes a product catalogue containing:
+### Step 1: Clone the Repository
 
-| Asset | Count |
-|---|---:|
-| Seed Products | 128 |
-| Product Categories | 20 |
-| Product Image Files | 129 |
-| Product Image Manifest Mappings | 128 |
-| SVG Banner/Backdrop Assets | 18 |
-
-### Product Image Directory
-
-```text
-public/images/products/
-```
-
-### Banner and Backdrop Directory
-
-```text
-public/images/backdrops/
-```
-
-### Product Image Manifest
-
-```text
-src/data/imageManifest.json
-```
-
-The image manifest maintains the mapping between product information and associated image assets.
-
-The project also contains image-related scripts to help manage and validate product image resources.
-
----
-
-# 11. SYSTEM REQUIREMENTS
-
-## Hardware Requirements
-
-- Computer or laptop.
-- Minimum 4 GB RAM recommended.
-- Sufficient disk space for source files and dependencies.
-- Internet connection for dependency installation.
-
-## Software Requirements
-
-- Windows, Linux or macOS.
-- Node.js version 18 or later recommended.
-- npm.
-- Visual Studio Code.
-- Google Chrome or another modern browser.
-- Git for version control.
-
----
-
-# 12. HOW TO DOWNLOAD AND RUN THE PROJECT ON YOUR PC
-
-Follow these instructions to execute EliteMart locally.
-
-## Step 1: Install Node.js
-
-Download Node.js from:
-
-https://nodejs.org/
-
-Install the recommended LTS version.
-
-Verify the installation:
+Open a terminal and execute:
 
 ```bash
-node -v
-npm -v
+git clone https://github.com/Saichandana554646/EliteMart-grocery-web-application.git
 ```
 
-## Step 2: Download the Project
-
-Download or clone the EliteMart repository from GitHub.
-
-## Step 3: Clone Using Git
-
-Open PowerShell or the VS Code terminal.
-
-Execute:
+### Step 2: Navigate to the Project Folder
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+cd EliteMart-grocery-web-application
 ```
 
-## Step 4: Open the Project Folder
-
-Move into the project directory containing `package.json`.
-
-```bash
-cd elite-mart
-```
-
-Open the project in Visual Studio Code:
-
-```bash
-code .
-```
-
-If the `code` command is not recognized, open VS Code manually and select:
-
-**File → Open Folder → elite-mart**
-
-## Step 5: Install Dependencies
-
-Open the VS Code terminal:
-
-**Terminal → New Terminal**
-
-Execute:
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-This command reads the package configuration and installs the required dependencies.
-
-## Step 6: Run the Application
-
-Execute:
+### Step 4: Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Vite starts the development server.
+### Step 5: Open the Application
 
-Open the local URL displayed in the terminal.
+After the development server starts, open the URL displayed in your terminal.
 
-The default Vite development address is usually:
+Default local development URL:
 
 ```text
 http://localhost:5173/
 ```
 
-EliteMart will now open in your browser.
+### Step 6: Create a Production Build
 
-**Important:** Always execute npm commands from the directory containing `package.json`, not from its parent folder.
-
----
-
-# 13. AVAILABLE NPM COMMANDS
-
-| Command | Purpose |
-|---|---|
-| `npm install` | Install project dependencies |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Generate the production build |
-| `npm run preview` | Preview the production build |
-| `npm run test:logic` | Run the project's logic test script |
-| `npm run check-images` | Check product image mappings |
-| `npm run fetch-images` | Run the image-fetching utility |
-| `npm run fetch-images:redo` | Re-run image fetching |
-| `npm run build-manifest` | Build the product image manifest |
-| `npm run fix-images` | Run image management/fixing utility |
-| `npm run drop-images` | Remove selected image assets |
-| `npm run clear-images` | Clear downloaded image assets |
-
-Image-management commands that modify or remove files should be used carefully.
-
----
-
-# 14. PRODUCTION BUILD
-
-Before deployment, generate the production build.
-
-Execute:
+To generate an optimized production build, execute:
 
 ```bash
 npm run build
 ```
 
-Vite generates the optimized production output inside:
+The generated production files will be available in the `dist/` directory.
 
-```text
-dist/
-```
-
-To preview the production build locally:
+### Step 7: Preview the Production Build
 
 ```bash
 npm run preview
 ```
 
-The production output can then be deployed to a compatible static frontend hosting platform.
+## Available Commands
 
----
+The following commands are used for normal project execution:
 
-# 15. GITHUB AND VERCEL DEPLOYMENT
+| Command           | Description                            |
+| ----------------- | -------------------------------------- |
+| `npm install`     | Installs project dependencies.         |
+| `npm run dev`     | Starts the local development server.   |
+| `npm run build`   | Generates the production build.        |
+| `npm run preview` | Previews the production build locally. |
 
-## GitHub Upload
+These are the main commands required to install, run, and build the application.
 
-GitHub can be used to maintain and share the EliteMart source code.
+## Demo Accounts
 
-Initialize Git if required:
+The application includes demonstration accounts for testing the customer and administrator workflows.
 
-```bash
-git init
+| Role     | Login Route    | Email                 | Password    |
+| -------- | -------------- | --------------------- | ----------- |
+| Customer | `/login`       | `demo@elitemart.com`  | `Demo@123`  |
+| Admin    | `/admin-login` | `admin@elitemart.com` | `Admin@123` |
+
+**Customer Account**
+
+The customer demo account includes sample customer information, a Hyderabad delivery address, and reward points.
+
+**Administrator Account**
+
+The administrator can access the admin portal after signing in through `/admin-login`.
+
+**Important Security Note:** These credentials are provided only for demonstration. Authentication is client-side, and demo passwords are stored in browser LocalStorage. Do not use real passwords or sensitive personal information.
+
+## Data Storage and Persistence
+
+EliteMart uses browser LocalStorage to maintain application data.
+
+The application stores demonstration information such as:
+
+- User accounts and session information.
+- Product catalogue and stock details.
+- Shopping cart items.
+- Wishlist items.
+- Customer addresses.
+- Orders and order status.
+- Categories and coupons.
+- Supplier information.
+- Customer profile information.
+- Inventory changes and application settings.
+
+The customer portal and admin portal use shared browser-based application state.
+
+For example, product, stock, category, and coupon changes made through the admin portal can be reflected in the customer storefront within the same browser profile.
+
+**Storage limitations:**
+
+- Data is stored locally in the browser.
+- Information is not automatically synchronized between different devices or browsers.
+- Clearing browser site data may remove saved application information.
+- Admin-uploaded product images remain browser-local.
+- LocalStorage is not suitable for secure production data storage.
+
+## Checkout and Payment Disclaimer
+
+The checkout process is implemented for demonstration purposes only.
+
+The application provides simulated payment options, including:
+
+- UPI
+- Debit Card
+- Credit Card
+- Cash on Delivery
+
+The payment process does not connect to an actual bank, UPI provider, or payment gateway.
+
+- No real payment is processed.
+- No real money is transferred.
+- Order confirmation represents a demo transaction.
+- Order tracking and delivery progress are simulated.
+- Do not enter real banking credentials, card details, or sensitive payment information.
+
+GST calculations and invoice generation are also demonstration features. The configured sample GSTIN is not a verified business registration and must not be treated as a valid tax invoice.
+
+## Product Images and Assets
+
+The project includes local product and visual assets.
+
+The image resources are organized under:
+
+```text
+public/
+└── images/
+    ├── products/
+    └── backdrops/
 ```
 
-Stage project changes:
+The project image data includes:
 
-```bash
-git add .
+- 128 product image mappings in the image manifest.
+- Product images stored locally under `public/images/products/`.
+- SVG banner and backdrop assets under `public/images/backdrops/`.
+- Image lookup and fallback handling through application utilities.
+
+Product images are resolved through the project's image-handling utilities.
+
+Keeping images locally available reduces dependence on third-party image URLs when the application is running.
+
+To review the product images, start the application and visit:
+
+```text
+http://localhost:5173/image-review
 ```
 
-Create a commit:
+## Testing Checklist
 
-```bash
-git commit -m "Initial EliteMart project"
-```
+The following checklist can be used to verify the main application workflows.
 
-Create the main branch:
+### Customer Workflow
 
-```bash
-git branch -M main
-```
+- [ ] Home page loads correctly.
+- [ ] Navigation links work.
+- [ ] Product categories are displayed.
+- [ ] Product search works.
+- [ ] Product details pages open correctly.
+- [ ] Products can be added to the cart.
+- [ ] Cart quantities can be updated.
+- [ ] Wishlist items can be added and removed.
+- [ ] Customer demo login works.
+- [ ] Delivery address selection works.
+- [ ] Coupon application and order calculations work.
+- [ ] Simulated payment options can be tested.
+- [ ] Order confirmation is displayed.
+- [ ] Orders appear in order history.
+- [ ] Order tracking displays the available status.
+- [ ] Eligible cancellation and reorder actions work.
 
-Connect your GitHub repository:
+### Admin Workflow
 
-```bash
-git remote add origin <YOUR_GITHUB_REPOSITORY_URL>
-```
+- [ ] Admin demo login works.
+- [ ] Admin dashboard loads correctly.
+- [ ] Products can be added, edited, and deleted.
+- [ ] Product stock can be updated.
+- [ ] Inventory information is displayed.
+- [ ] Categories can be managed.
+- [ ] Orders can be reviewed and updated.
+- [ ] Customer management controls work.
+- [ ] Coupons can be managed.
+- [ ] Supplier information can be managed.
+- [ ] POS billing can be tested.
+- [ ] Invoice view and print options work.
+- [ ] Sales reports can be filtered.
+- [ ] CSV export can be tested.
 
-Push the project:
+### Project Verification
 
-```bash
-git push -u origin main
-```
+- [ ] Dependencies install successfully using `npm install`.
+- [ ] Development server starts using `npm run dev`.
+- [ ] Production build completes using `npm run build`.
+- [ ] Production preview works.
+- [ ] Images load correctly or show fallback content.
+- [ ] Main pages work on desktop and mobile screen sizes.
+- [ ] No critical console errors remain.
 
-## Vercel Deployment
+Only mark a checklist item as complete after testing it in the application.
 
-1. Open https://vercel.com/
-2. Sign in using your GitHub account.
-3. Select Add New Project.
-4. Import the EliteMart repository.
-5. Select Vite as the framework preset.
-6. Configure the build settings.
+## Deployment
 
-| Setting | Value |
-|---|---|
-| Framework Preset | Vite |
-| Root Directory | `./` or the directory containing package.json |
-| Install Command | `npm install` |
-| Build Command | `npm run build` |
-| Output Directory | `dist` |
+EliteMart is deployed using **Vercel** and connected to its GitHub repository.
 
-7. Click Deploy.
-8. Wait for the deployment to finish.
-9. Open the generated deployment URL.
+**Live Application:**
 
-For client-side routing, ensure the deployment configuration supports the application's route fallback behavior.
+[https://elite-mart-grocery-web-application.vercel.app/](https://elite-mart-grocery-web-application.vercel.app/)
 
----
+**GitHub Repository:**
 
-# 16. TESTING AND VALIDATION
+[https://github.com/Saichandana554646/EliteMart-grocery-web-application](https://github.com/Saichandana554646/EliteMart-grocery-web-application)
 
-Testing is important to verify the functionality of the application.
+### Deployment Configuration
 
-## Cart Testing
+| Setting           | Value           |
+| ----------------- | --------------- |
+| Hosting Platform  | Vercel          |
+| Framework Preset  | Vite            |
+| Root Directory    | `./`            |
+| Install Command   | `npm install`   |
+| Build Command     | `npm run build` |
+| Output Directory  | `dist`          |
+| Production Branch | `main`          |
 
-- Add products to cart.
-- Remove products.
-- Increase and decrease quantities.
-- Calculate subtotal.
-- Calculate delivery charges.
-- Calculate handling fees.
-- Verify final payable amount.
+### Deployment Workflow
 
-## Coupon Testing
+1. Push the project source code to the GitHub repository.
+2. Import the GitHub repository into Vercel.
+3. Configure the Vite build settings.
+4. Deploy the application.
+5. Vercel generates the live application URL.
+6. Future commits pushed to the connected production branch can trigger automatic redeployment.
 
-- Valid coupon.
-- Invalid coupon.
-- Minimum order amount.
-- Percentage discount.
-- Fixed-value discount.
-- Maximum discount limit.
-- Coupon expiry and active status.
+## Known Limitations
 
-## Authentication Testing
+- The application is frontend-only and does not include a backend API or remote database.
+- Authentication and role-based route protection are client-side demonstrations.
+- Demo passwords are stored in browser LocalStorage.
+- Payments and order fulfilment are simulated.
+- Delivery tracking does not connect to a real delivery service.
+- Admin-uploaded images are browser-local and are not automatically added to the GitHub repository.
+- Store data is not synchronized across multiple devices.
+- GST invoice information contains sample business details and is not valid for real tax transactions.
+- A production application would require secure backend services and database integration.
 
-- Customer login.
-- Customer registration.
-- Administrator login.
-- Protected route access.
-- Role-based navigation.
+## Future Enhancements
 
-## Order Testing
+- Develop a backend using Java and Spring Boot.
+- Integrate MySQL for persistent data storage.
+- Implement secure authentication and authorization.
+- Integrate a real payment gateway.
+- Add live delivery partner integration and order tracking.
+- Store product images using cloud-based storage.
+- Implement email and SMS notifications.
+- Add automated unit, integration, and end-to-end testing.
+- Improve production monitoring, security, and error handling.
+- Add personalized product recommendations and advanced analytics.
 
-- Create an order.
-- View order history.
-- View order details.
-- Update order status.
-- Check eligible cancellation operations.
-- Verify associated inventory behaviour.
+## Author
 
-## Administrator Testing
+**Project:** EliteMart – Modern Grocery E-commerce Web Application
 
-- Product management.
-- Category management.
-- Inventory updates.
-- Order management.
-- Customer management.
-- Coupon management.
-- Supplier management.
-- POS billing.
-- Sales report export.
+**GitHub:** [https://github.com/Saichandana554646](https://github.com/Saichandana554646)
 
-## Image Testing
+**Project Repository:** [https://github.com/Saichandana554646/EliteMart-grocery-web-application](https://github.com/Saichandana554646/EliteMart-grocery-web-application)
 
-- Product image availability.
-- Image manifest mapping.
-- Missing image detection.
-- Image fallback behaviour.
-
-The project includes a logic test script and image validation utilities. A fresh installation, production build and browser-based end-to-end testing should also be completed before final submission.
-
----
-
-# 17. CURRENT IMPLEMENTATION AND LIMITATIONS
-
-The current EliteMart implementation is a frontend demonstration application.
-
-Its major features use React state management and browser LocalStorage.
-
-The following limitations apply:
-
-1. The application does not currently include a production backend API.
-2. It does not use a centralized remote database.
-3. Authentication and authorization are implemented on the frontend for demonstration.
-4. Browser LocalStorage is not suitable for production storage of sensitive information.
-5. Payment processing is simulated.
-6. Delivery and order tracking are demonstration workflows.
-7. Browser-local data is not automatically synchronized across different devices.
-8. Admin-uploaded product images are stored in browser storage and are not automatically included in the source repository.
-9. GST invoice information is intended for demonstration and must not be treated as a valid tax invoice.
+**Live Application:** [https://elite-mart-grocery-web-application.vercel.app/](https://elite-mart-grocery-web-application.vercel.app/)
 
 ---
 
-# 18. FUTURE ENHANCEMENTS
-
-EliteMart can be extended into a complete full-stack e-commerce application.
-
-### Backend Development
-
-Potential backend technologies:
-
-- Java.
-- Spring Boot.
-- Spring Data JPA.
-- Hibernate.
-- REST APIs.
-
-### Database Integration
-
-- MySQL.
-- Database normalization.
-- User and role management.
-- Product and inventory tables.
-- Order and payment records.
-- Customer address management.
-
-### Security Improvements
-
-- Password hashing.
-- Secure authentication.
-- Server-side authorization.
-- Protected REST APIs.
-- Secure session or token management.
-
-### Additional Enhancements
-
-- Real payment gateway integration.
-- Real-time order tracking.
-- Email and SMS notifications.
-- Cloud-based image storage.
-- Advanced product recommendations.
-- Automated testing.
-- Production deployment.
-- Mobile-friendly shopping experience.
-
-A centralized backend and database would allow multiple customers and administrators to securely access synchronized application data.
-
----
-
-# 19. CONCLUSION
-
-EliteMart demonstrates the development of a modern grocery e-commerce web application using React.js and modern frontend technologies.
-
-The project combines customer shopping functionality with administrator store-management operations in a single application.
-
-It demonstrates important concepts such as component-based development, client-side routing, shared state management, LocalStorage persistence, product catalogue organization, shopping cart calculations, coupon management, reward points and administrative operations.
-
-Through this project, practical experience is gained in React.js, JavaScript, HTML5, CSS3, Bootstrap, Vite, application architecture and frontend development.
-
-The application provides a foundation that can be extended into a complete full-stack e-commerce platform using Java Spring Boot and MySQL.
-
----
-
-# 20. DEVELOPER INFORMATION
-
-**Project Title:** EliteMart – Modern Grocery E-Commerce Web Application
-
-**Developed By:** Sai Chandana Atiketi
-
-**Domain:** E-Commerce / Online Grocery Shopping
-
-**GitHub Repository:** Add your repository URL here.
-
-**Live Application:** Add your deployed application URL here, if available.
-
----
-
-# LICENSE AND COPYRIGHT
-
-This project is developed as an educational and portfolio project.
-
-The source code is intended for learning, demonstration and academic evaluation.
-
-A separate license should be added to the repository if redistribution or reuse permissions need to be formally defined.
-
----
-
-<div align="center">
-
-**ELITEMART – Smart Shopping, Simplified! 🛒**
-
-Developed with dedication by **Sai Chandana Atiketi**
-
-</div>
+*EliteMart is project developed to demonstrate modern frontend development, React application architecture, e-commerce workflows, and deployment using GitHub and Vercel.*
