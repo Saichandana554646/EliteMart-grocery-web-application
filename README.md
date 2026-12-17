@@ -1,4 +1,4 @@
-# EliteMart – Modern Grocery E-commerce Web Application
+# EliteMart – A Modrean Online Grocery Web Application
 
 EliteMart is a modern React-based grocery and household essentials shopping web application designed to provide a convenient and organized online shopping experience. It includes a customer-facing storefront and a dedicated admin portal for managing store operations.
 
