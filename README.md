@@ -122,9 +122,8 @@ Covers 10 management views: **Dashboard**, **Products**, **Categories**, **Inven
 
 ---
 
-## **Folder Structure**
+📁 Folder Structure
 
-```text
 EliteMart-grocery-web-application/
 ├── public/
 │   └── images/
@@ -152,7 +151,7 @@ EliteMart-grocery-web-application/
 └── vite.config.js
 
 
-Local Setup
+🛒 Local Setup
 Prerequisites
 - Node.js (version 18 or later)
 - npm
@@ -162,11 +161,11 @@ Prerequisites
 Installation Steps
 1. Clone the repository
 
-   Use the Git clone command with the EliteMart repository URL.
+Clone the EliteMart repository using Git.
 
 2. Enter the project folder
 
-   Navigate to the downloaded EliteMart project directory.
+Navigate to the downloaded EliteMart project directory.
 
 3. Install dependencies
 
@@ -193,7 +192,7 @@ The demo account includes sample profile information, a Hyderabad delivery addre
 
 Security Note: Authentication is handled on the client side using demo credentials stored in LocalStorage. Avoid using real passwords or sensitive personal information.
 💾 Data Storage
-EliteMart uses browser LocalStorage to store customer accounts, product information, cart items, wishlists, delivery addresses, orders, coupons, and other application data.
+EliteMart uses browser LocalStorage to store customer accounts, product information, cart items, wishlists, delivery addresses, orders, and other application data.
 - Data is stored locally in the browser and does not synchronize across different devices.
 - Clearing browser site data will remove the saved application data.
 - Changes made in the application remain available in the same browser profile.
@@ -202,7 +201,7 @@ Simulated Checkout: UPI, debit card, credit card, and Cash on Delivery options a
 
 Sample Invoices: GST calculations and receipts use sample business information for demonstration purposes. They are not valid tax invoices.
 🖼️ Product Assets
-EliteMart includes 128 locally bundled product images stored in the public/images/products folder, along with SVG background images stored in the public/images/backdrops folder.
+EliteMart includes 128 locally bundled product images stored in the public/images/products/ folder, along with SVG background images stored in the public/images/backdrops/ folder.
 
 The application uses image fallback helpers to handle missing product images.
 
@@ -211,7 +210,6 @@ When running the project locally, the image review page can be accessed at:
 http://localhost:5173/image-review
 🚀 Deployment
 EliteMart is deployed using Vercel. The project can be configured to deploy automatically whenever updated changes are pushed to the main branch of the GitHub repository.
-
 Deployment Configuration
 - Framework Preset: Vite
 - Root Directory: ./
@@ -233,7 +231,6 @@ Future Enhancements
 - Add SMS and email notifications.
 - Develop automated testing and improve application reliability.
 - Introduce personalized product recommendations.
-
 👩‍💻 Author
 Sai Chandana Atiketi
 
