@@ -150,6 +150,7 @@ EliteMart-grocery-web-application/
 ├── package.json
 ├── package-lock.json
 └── vite.config.js
+```
 
 
 ### **Local Setup**
