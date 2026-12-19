@@ -257,5 +257,5 @@ B.Tech in Computer Science and Engineering
 Malla Reddy Engineering College for Women, Hyderabad
 - GitHub: [Saichandana554646](https://github.com/Saichandana554646)
 - LinkedIn: [Sai Chandana Atiketi](https://www.linkedin.com/in/sai-chandana-atiketi-687735294/)
-Built with React.js to make everyday grocery shopping simpler and smarter.
----
+
+*Built with React.js to make everyday grocery shopping simpler and smarter.*
