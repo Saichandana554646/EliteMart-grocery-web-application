@@ -213,13 +213,12 @@ Sample Invoices: GST calculations and receipts use sample business information f
 
 ### **🖼️ Product Assets**
 
-EliteMart includes 128 locally bundled product images stored in the public/images/products/ folder, along with SVG background images stored in the public/images/backdrops/ folder.
+EliteMart includes 128 locally bundled product images stored in the public/images/products/ folder and SVG background images stored in the public/images/backdrops/ folder.
 
 The application uses image fallback helpers to handle missing product images.
 
-When running the project locally, the image review page can be accessed at:
+Note: Product images and background assets are bundled locally within the project, so they are available when the application is running.
 
-http://localhost:5173/image-review
 
 ### **🚀 Deployment**
 EliteMart is deployed using Vercel. The project can be configured to deploy automatically whenever updated changes are pushed to the main branch of the GitHub repository.
