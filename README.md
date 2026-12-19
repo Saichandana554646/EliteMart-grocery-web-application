@@ -124,13 +124,12 @@ Covers 10 management views: **Dashboard**, **Products**, **Categories**, **Inven
 
 ### 📁**Folder Structure**
 
+```text
 EliteMart-grocery-web-application/
-│
 ├── public/
 │   └── images/
 │       ├── products/
 │       └── backdrops/
-│
 ├── src/
 │   ├── components/
 │   ├── context/
@@ -144,7 +143,6 @@ EliteMart-grocery-web-application/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
-│
 ├── .gitignore
 ├── README.md
 ├── execution part.txt
@@ -223,7 +221,7 @@ Note: Product images and background assets are bundled locally within the projec
 ### **🚀 Deployment**
 EliteMart is deployed using Vercel. The project can be configured to deploy automatically whenever updated changes are pushed to the main branch of the GitHub repository.
 
-### ***Deployment Configuration**
+### **Deployment Configuration**
 
 - Framework Preset: Vite
 - Root Directory: ./
@@ -232,7 +230,7 @@ EliteMart is deployed using Vercel. The project can be configured to deploy auto
 - Output Directory: dist
 - Production Branch: main
   
-### ***Limitations**
+### **Limitations**
 
 - EliteMart is a frontend-only application without a backend API or remote database.
 - Authentication and application data are managed on the client side.
@@ -240,7 +238,7 @@ EliteMart is deployed using Vercel. The project can be configured to deploy auto
 - Checkout and payment options are simulations, not real transactions.
 - Sample GST invoices are not valid tax documents.
 - 
-### ***Future Enhancements**
+### **Future Enhancements**
 
 - Develop a Java and Spring Boot backend integrated with a MySQL database.
 - Implement secure server-side authentication.
@@ -250,12 +248,12 @@ EliteMart is deployed using Vercel. The project can be configured to deploy auto
 - Develop automated testing and improve application reliability.
 - Introduce personalized product recommendations.
   
-### ***👩‍💻 Author**
+### **👩‍💻 Author**
 
 Sai Chandana Atiketi
 
 B.Tech in Computer Science and Engineering
 Malla Reddy Engineering College for Women, Hyderabad
-- GitHub: Saichandana554646
-- LinkedIn: Sai Chandana Atiketi
+- GitHub: [Saichandana554646](https://github.com/Saichandana554646)
+- LinkedIn: [Sai Chandana Atiketi](https://www.linkedin.com/in/sai-chandana-atiketi-687735294/)
 Built with React.js to make everyday grocery shopping simpler and smarter.
