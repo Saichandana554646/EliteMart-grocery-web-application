@@ -50,10 +50,9 @@ The storefront organizes everyday essentials into 8 main groups, including produ
 1. **Customer Portal:** Shoppers can browse categories, search items, manage carts and wishlists, save delivery addresses, apply coupons, place demo orders, and track order history.
 2. **Admin Portal:** Store managers can update stock, manage products and categories, process orders, oversee customer accounts, configure coupons and suppliers, run walk-in POS billing, and export sales reports.
 
----
-
 <img width="1220" height="640" alt="d" src="https://github.com/user-attachments/assets/7acb62c5-d7d2-47ed-a2bf-55d5a810af1c" />
 
+---
 
 ## **Objectives**
 
