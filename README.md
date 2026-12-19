@@ -64,7 +64,7 @@ The storefront organizes everyday essentials into 8 main groups, including produ
 
 ---
 
-## ✨ **Key Features**
+## **Key Features**
 
 ### **Customer Experience**
 
@@ -122,13 +122,15 @@ Covers 10 management views: **Dashboard**, **Products**, **Categories**, **Inven
 
 ---
 
-📁 Folder Structure
+### 📁**Folder Structure**
 
 EliteMart-grocery-web-application/
+│
 ├── public/
 │   └── images/
 │       ├── products/
 │       └── backdrops/
+│
 ├── src/
 │   ├── components/
 │   ├── context/
@@ -142,6 +144,7 @@ EliteMart-grocery-web-application/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
+│
 ├── .gitignore
 ├── README.md
 ├── execution part.txt
@@ -151,14 +154,16 @@ EliteMart-grocery-web-application/
 └── vite.config.js
 
 
-🛒 Local Setup
+### **Local Setup**
 Prerequisites
 - Node.js (version 18 or later)
 - npm
 - Git
 - A code editor such as VS Code
 - A modern web browser
-Installation Steps
+  
+### **Installation Steps**
+
 1. Clone the repository
 
 Clone the EliteMart repository using Git.
@@ -178,20 +183,25 @@ Run npm run dev to launch the application locally.
 5. Open the application
 
 Visit http://localhost:5173/ in your browser.
-Available Commands
+
+### **Available Commands**
 - npm install – Installs the required project dependencies.
 - npm run dev – Starts the local Vite development server.
 - npm run build – Creates the production build in the dist folder.
 - npm run preview – Runs the production build locally for preview.
-🔐 Demo Account
-Customer Account
+  
+### **🔐 Demo Account**
+
+### **Customer Account**
 - Login Page: /login
 - Email: demo@elitemart.com
 - Password: Demo@123
 The demo account includes sample profile information, a Hyderabad delivery address, and reward points.
 
 Security Note: Authentication is handled on the client side using demo credentials stored in LocalStorage. Avoid using real passwords or sensitive personal information.
-💾 Data Storage
+
+
+### **💾 Data Storage**
 EliteMart uses browser LocalStorage to store customer accounts, product information, cart items, wishlists, delivery addresses, orders, and other application data.
 - Data is stored locally in the browser and does not synchronize across different devices.
 - Clearing browser site data will remove the saved application data.
@@ -200,7 +210,9 @@ Disclaimers
 Simulated Checkout: UPI, debit card, credit card, and Cash on Delivery options are demonstrations only. No real payment is processed. Do not enter actual banking or card details.
 
 Sample Invoices: GST calculations and receipts use sample business information for demonstration purposes. They are not valid tax invoices.
-🖼️ Product Assets
+
+### **🖼️ Product Assets**
+
 EliteMart includes 128 locally bundled product images stored in the public/images/products/ folder, along with SVG background images stored in the public/images/backdrops/ folder.
 
 The application uses image fallback helpers to handle missing product images.
@@ -208,22 +220,29 @@ The application uses image fallback helpers to handle missing product images.
 When running the project locally, the image review page can be accessed at:
 
 http://localhost:5173/image-review
-🚀 Deployment
+
+### **🚀 Deployment**
 EliteMart is deployed using Vercel. The project can be configured to deploy automatically whenever updated changes are pushed to the main branch of the GitHub repository.
-Deployment Configuration
+
+### ***Deployment Configuration**
+
 - Framework Preset: Vite
 - Root Directory: ./
 - Install Command: npm install
 - Build Command: npm run build
 - Output Directory: dist
 - Production Branch: main
-Limitations
+  
+### ***Limitations**
+
 - EliteMart is a frontend-only application without a backend API or remote database.
 - Authentication and application data are managed on the client side.
 - LocalStorage data does not synchronize across devices.
 - Checkout and payment options are simulations, not real transactions.
 - Sample GST invoices are not valid tax documents.
-Future Enhancements
+- 
+### ***Future Enhancements**
+
 - Develop a Java and Spring Boot backend integrated with a MySQL database.
 - Implement secure server-side authentication.
 - Introduce cloud-based product image storage.
@@ -231,7 +250,9 @@ Future Enhancements
 - Add SMS and email notifications.
 - Develop automated testing and improve application reliability.
 - Introduce personalized product recommendations.
-👩‍💻 Author
+  
+### ***👩‍💻 Author**
+
 Sai Chandana Atiketi
 
 B.Tech in Computer Science and Engineering
