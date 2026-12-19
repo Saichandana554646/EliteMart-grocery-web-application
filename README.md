@@ -1,16 +1,18 @@
 # 🛒 **EliteMart – Online Grocery Web Application**
 
-A modern, responsive React storefront and store-management suite built for everyday grocery and household shopping [0.1.7]. It combines a customer shopping portal with an administrative dashboard for catalog, inventory, billing, and sales operations [0.1.7].
+A modern, responsive React storefront and store-management suite built for everyday grocery and household shopping. It combines a customer shopping portal with an administrative dashboard for catalog, inventory, billing, and sales operations.
 
-**Deployed live on Vercel [0.1.7].**
+**Deployed live on Vercel**
 
 ---
 
 ## **Project Links**
 
-* **Live Demo:** [EliteMart](https://elite-mart-grocery-web-application.vercel.app/) [0.1.7]
-* **GitHub Repository:** [Saichandana554646/EliteMart-grocery-web-application](https://github.com/Saichandana554646/EliteMart-grocery-web-application) [0.1.7]
-* **Hosting:** Vercel [0.1.7]
+* **Live Demo:** [EliteMart](https://elite-mart-grocery-web-application.vercel.app/) 
+* **GitHub Repository:** [Saichandana554646/EliteMart-grocery-web-application](https://github.com/Saichandana554646/EliteMart-grocery-web-application) 
+* **Hosting:** Vercel
+
+<img width="1532" height="439" alt="do" src="https://github.com/user-attachments/assets/3499f7f7-e176-445e-811d-b6c3c9792960" />
 
 ---
 
@@ -36,27 +38,27 @@ A modern, responsive React storefront and store-management suite built for every
 
 ## **Overview**
 
-* **App Name:** EliteMart [0.1.7]
-* **Type:** Single Page Application (SPA) [0.1.7]
-* **Core Stack:** React 18, Vite 5, Bootstrap 5 [0.1.7]
-* **Catalog Size:** 128 seeded items across 20 categories [0.1.7]
+* **App Name:** EliteMart 
+* **Type:** Single Page Application (SPA) 
+* **Core Stack:** React 18, Vite 5, Bootstrap 5 
+* **Catalog Size:** 128 seeded items across 20 categories 
 
-The storefront organizes everyday essentials into 8 main groups, including produce, bakery and dairy, pantry staples, snacks, personal care, home supplies, pet care, and wellness items [0.1.7].
+The storefront organizes everyday essentials into 8 main groups, including produce, bakery and dairy, pantry staples, snacks, personal care, home supplies, pet care, and wellness items.
 
 ### **User Portals**
 
-1. **Customer Portal:** Shoppers can browse categories, search items, manage carts and wishlists, save delivery addresses, apply coupons, place demo orders, and track order history [0.1.7].
-2. **Admin Portal:** Store managers can update stock, manage products and categories, process orders, oversee customer accounts, configure coupons and suppliers, run walk-in POS billing, and export sales reports [0.1.7].
+1. **Customer Portal:** Shoppers can browse categories, search items, manage carts and wishlists, save delivery addresses, apply coupons, place demo orders, and track order history.
+2. **Admin Portal:** Store managers can update stock, manage products and categories, process orders, oversee customer accounts, configure coupons and suppliers, run walk-in POS billing, and export sales reports.
 
 ---
 
 ## **Objectives**
 
-* Build a responsive grocery shopping interface with fast search and category filters [0.1.7].
-* Support cart, wishlist, registration, login, and address book workflows [0.1.7].
-* Demonstrate promo coupons, reward points, and GST billing calculations [0.1.7].
-* Provide a route-protected admin dashboard for daily store operations [0.1.7].
-* Persist data locally in browser storage and deploy live via Vercel [0.1.7].
+* Build a responsive grocery shopping interface with fast search and category filters.
+* Support cart, wishlist, registration, login, and address book workflows.
+* Demonstrate promo coupons, reward points, and GST billing calculations.
+* Provide a route-protected admin dashboard for daily store operations.
+* Persist data locally in browser storage and deploy live via Vercel.
 
 ---
 
@@ -64,38 +66,38 @@ The storefront organizes everyday essentials into 8 main groups, including produ
 
 ### **Customer Experience**
 
-* Promotional home banners, curated collections, and 20 browseable categories [0.1.7].
-* Keyword search, category filters, and detailed pricing/stock views [0.1.7].
-* Cart quantity controls, saved wishlists, and store location selection [0.1.7].
-* Account registration, login, profile updates, and delivery address management [0.1.7].
-* Checkout with promo codes, reward points, and simulated UPI, card, or Cash on Delivery options [0.1.7].
-* Order confirmation, simulated tracking progress, order history, cancellations, and reordering [0.1.7].
+* Promotional home banners, curated collections, and 20 browseable categories.
+* Keyword search, category filters, and detailed pricing/stock views.
+* Cart quantity controls, saved wishlists, and store location selection.
+* Account registration, login, profile updates, and delivery address management.
+* Checkout with promo codes, reward points, and simulated UPI, card, or Cash on Delivery options.
+* Order confirmation, simulated tracking progress, order history, cancellations, and reordering.
 
 ### **Admin Dashboard**
 
-* Dedicated admin login with protected routes and revenue/order metrics [0.1.7].
-* Full create, edit, and delete controls for products (with local image uploads) and categories [0.1.7].
-* Stock tracking with low-stock and out-of-stock alerts [0.1.7].
-* Order status updates, customer block/unblock toggles, coupon setup, and supplier records [0.1.7].
-* Walk-in Point-of-Sale (POS) billing with GST calculations and printable receipts [0.1.7].
-* Date-filtered sales reports with CSV export [0.1.7].
+* Dedicated admin login with protected routes and revenue/order metrics.
+* Full create, edit, and delete controls for products (with local image uploads) and categories.
+* Stock tracking with low-stock and out-of-stock alerts.
+* Order status updates, customer block/unblock toggles, coupon setup, and supplier records.
+* Walk-in Point-of-Sale (POS) billing with GST calculations and printable receipts.
+* Date-filtered sales reports with CSV export.
 
 ### **Technical Highlights**
 
-* Modular React components with client-side routing via `react-router-dom` [0.1.7].
-* Shared global state using Context API synced with browser `LocalStorage` [0.1.7].
-* Responsive Bootstrap 5 layout with fallback product images and toast alerts [0.1.7].
+* Modular React components with client-side routing via `react-router-dom`.
+* Shared global state using Context API synced with browser `LocalStorage`.
+* Responsive Bootstrap 5 layout with fallback product images and toast alerts.
 
 ---
 
 ## **Tech Stack**
 
-* **Frontend:** HTML5, CSS3, JavaScript (ES6+), React 18 [0.1.7]
-* **Routing & UI:** React Router DOM, Bootstrap 5, Bootstrap Icons [0.1.7]
-* **Build & State:** Vite 5, Context API, Browser `LocalStorage` [0.1.7]
-* **Tools & Hosting:** Git, GitHub, Visual Studio Code, Vercel [0.1.7]
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+), React 18
+* **Routing & UI:** React Router DOM, Bootstrap 5, Bootstrap Icons
+* **Build & State:** Vite 5, Context API, Browser `LocalStorage`
+* **Tools & Hosting:** Git, GitHub, Visual Studio Code, Vercel
 
-> **Note:** This is a frontend-only prototype without a backend server, remote database, or live payment gateway [0.1.7].
+> **Note:** This is a frontend-only prototype without a backend server, remote database, or live payment gateway.
 
 ---
 
@@ -103,18 +105,18 @@ The storefront organizes everyday essentials into 8 main groups, including produ
 
 ### **Customer Pages**
 
-Covers 12 core views: **Home**, **Categories**, **Products**, **Product Details**, **Cart**, **Wishlist**, **Login**, **Checkout**, **Order Confirmation**, **Orders**, **Order Tracking**, and **Account** [0.1.7].
+Covers 12 core views: **Home**, **Categories**, **Products**, **Product Details**, **Cart**, **Wishlist**, **Login**, **Checkout**, **Order Confirmation**, **Orders**, **Order Tracking**, and **Account**.
 
 ### **Admin Pages (`src/pages/admin/`)**
 
-Covers 10 management views: **Dashboard**, **Products**, **Categories**, **Inventory**, **Orders**, **Customers**, **Coupons**, **Suppliers**, **POS**, and **Reports** [0.1.7].
+Covers 10 management views: **Dashboard**, **Products**, **Categories**, **Inventory**, **Orders**, **Customers**, **Coupons**, **Suppliers**, **POS**, and **Reports**.
 
 ### **Core Directories**
 
-* `src/context/` – Global state providers for auth, catalog, cart, wishlist, orders, location, store settings, and notifications [0.1.7].
+* `src/context/` – Global state providers for auth, catalog, cart, wishlist, orders, location, store settings, and notifications.
 * `src/hooks/` – Reusable custom hooks including `LocalStorage` sync [0.1.7].
-* `src/utils/` – Helpers for pricing, coupons, GST, simulated payments, rewards, delivery checks, CSV exports, and image lookup [0.1.7].
-* `src/data/` – Seeded products, categories, demo users, banners, and image mappings [0.1.7].
+* `src/utils/` – Helpers for pricing, coupons, GST, simulated payments, rewards, delivery checks, CSV exports, and image lookup.
+* `src/data/` – Seeded products, categories, demo users, banners, and image mappings.
 
 ---
 
