@@ -52,6 +52,9 @@ The storefront organizes everyday essentials into 8 main groups, including produ
 
 ---
 
+<img width="1220" height="640" alt="d" src="https://github.com/user-attachments/assets/7acb62c5-d7d2-47ed-a2bf-55d5a810af1c" />
+
+
 ## **Objectives**
 
 * Build a responsive grocery shopping interface with fast search and category filters.
@@ -148,90 +151,95 @@ EliteMart-grocery-web-application/
 ├── package.json
 ├── package-lock.json
 └── vite.config.js
-Use code with caution.
+
 
 Local Setup
-
-
 Prerequisites
+- Node.js (version 18 or later)
+- npm
+- Git
+- A code editor such as VS Code
+- A modern web browser
+Installation Steps
+1. Clone the repository
 
-• Node.js (v18 or later), npm, Git, a code editor, and a modern browser.
+   Use the Git clone command with the EliteMart repository URL.
 
-Steps
+2. Enter the project folder
 
-1. Clone the repositorybash
-git clone https://github.com/Saichandana554646/EliteMart-grocery-web-application.git
-Use code with caution.
-2. Enter the project folderbash
-cd EliteMart-grocery-web-application
-Use code with caution.
-3. Install dependenciesbash
-npm install
-Use code with caution.
-4. Start the dev serverbash
-npm run dev
-Use code with caution.
-5. Open in browser: Visit http://localhost:5173/
+   Navigate to the downloaded EliteMart project directory.
 
-Commands
+3. Install dependencies
 
-• npm install – Installs project packages.
-• npm run dev – Runs the local Vite development server.
-• npm run build – Creates a production build in dist/.
-• npm run preview – Serves the production build locally.
+Run npm install to install all required project packages.
 
-🔐 Demo Accounts
+4. Start the development server
 
-• Customer Account (/login)
-	• Email: demo@elitemart.com
-	• Password: Demo@123
-	• (Pre-loaded with profile data, a Hyderabad address, and reward points.)
-• Admin Account (/admin-login)
-	• Email: admin@elitemart.com
-	• Password: Admin@123
-Security Note: Authentication is client-side with demo credentials saved in LocalStorage. Do not use real passwords or sensitive personal information.
+Run npm run dev to launch the application locally.
 
-Data Storage
+5. Open the application
 
-EliteMart saves user accounts, catalog edits, stock counts, cart items, wishlists, addresses, orders, coupons, and supplier records in browser LocalStorage. Updates made in the Admin Portal immediately appear in the Customer Portal within the same browser.
-• Data stays local to one browser profile and does not sync across devices.
-• Clearing browser site data erases saved changes and uploaded images.
+Visit http://localhost:5173/ in your browser.
+Available Commands
+- npm install – Installs the required project dependencies.
+- npm run dev – Starts the local Vite development server.
+- npm run build – Creates the production build in the dist folder.
+- npm run preview – Runs the production build locally for preview.
+🔐 Demo Account
+Customer Account
+- Login Page: /login
+- Email: demo@elitemart.com
+- Password: Demo@123
+The demo account includes sample profile information, a Hyderabad delivery address, and reward points.
 
+Security Note: Authentication is handled on the client side using demo credentials stored in LocalStorage. Avoid using real passwords or sensitive personal information.
+💾 Data Storage
+EliteMart uses browser LocalStorage to store customer accounts, product information, cart items, wishlists, delivery addresses, orders, coupons, and other application data.
+- Data is stored locally in the browser and does not synchronize across different devices.
+- Clearing browser site data will remove the saved application data.
+- Changes made in the application remain available in the same browser profile.
 Disclaimers
+Simulated Checkout: UPI, debit card, credit card, and Cash on Delivery options are demonstrations only. No real payment is processed. Do not enter actual banking or card details.
 
-• Simulated Checkout: UPI, Debit Card, Credit Card, and Cash on Delivery options are UI simulations—no real money is transferred. Do not enter real card or banking details.
-• Sample Invoices: GST calculations and receipts use placeholder business details and an unverified GSTIN for demonstration only.
+Sample Invoices: GST calculations and receipts use sample business information for demonstration purposes. They are not valid tax invoices.
+🖼️ Product Assets
+EliteMart includes 128 locally bundled product images stored in the public/images/products folder, along with SVG background images stored in the public/images/backdrops folder.
 
-Product Assets
+The application uses image fallback helpers to handle missing product images.
 
-All 128 product images (public/images/products/) and SVG backdrops (public/images/backdrops/) are bundled locally and resolved with fallback helpers. When running locally, inspect all mapped images at http://localhost:5173/image-review.
+When running the project locally, the image review page can be accessed at:
 
-Deployment
+http://localhost:5173/image-review
+🚀 Deployment
+EliteMart is deployed using Vercel. The project can be configured to deploy automatically whenever updated changes are pushed to the main branch of the GitHub repository.
 
-EliteMart deploys automatically on Vercel whenever changes are pushed to the main branch on GitHub:
-• Framework Preset: Vite
-• Root Directory: ./
-• Install Command: npm install
-• Build Command: npm run build
-• Output Directory: dist
-
+Deployment Configuration
+- Framework Preset: Vite
+- Root Directory: ./
+- Install Command: npm install
+- Build Command: npm run build
+- Output Directory: dist
+- Production Branch: main
 Limitations
-
-• Frontend-only prototype with no backend API, remote database, or real payment/delivery integrations.
-• Client-side auth, LocalStorage data, and local admin image uploads do not sync across devices.
-• Sample GST invoices are not valid tax documents.
-
+- EliteMart is a frontend-only application without a backend API or remote database.
+- Authentication and application data are managed on the client side.
+- LocalStorage data does not synchronize across devices.
+- Checkout and payment options are simulations, not real transactions.
+- Sample GST invoices are not valid tax documents.
 Future Enhancements
-
-• Develop a Java and Spring Boot backend paired with a MySQL database.
-• Add server-side authentication, cloud image storage, and automated test suites.
-• Integrate live payment gateways, delivery tracking, SMS/email alerts, and personalized recommendations.
+- Develop a Java and Spring Boot backend integrated with a MySQL database.
+- Implement secure server-side authentication.
+- Introduce cloud-based product image storage.
+- Integrate real payment gateways and delivery tracking.
+- Add SMS and email notifications.
+- Develop automated testing and improve application reliability.
+- Introduce personalized product recommendations.
 
 👩‍💻 Author
-
 Sai Chandana Atiketi
+
 B.Tech in Computer Science and Engineering
 Malla Reddy Engineering College for Women, Hyderabad
-• GitHub: Saichandana554646
-• LinkedIn: Sai Chandana Atiketi
+- GitHub: Saichandana554646
+- LinkedIn: Sai Chandana Atiketi
 Built with React.js to make everyday grocery shopping simpler and smarter.
